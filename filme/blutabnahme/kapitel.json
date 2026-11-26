@@ -1,0 +1,47 @@
+[
+ {
+  "nr": "",
+  "titel": "Einstieg",
+  "start": 0.0
+ },
+ {
+  "nr": "1",
+  "titel": "Vorbereitung",
+  "start": 14.5
+ },
+ {
+  "nr": "2",
+  "titel": "Vene und Hautdesinfektion",
+  "start": 68.88
+ },
+ {
+  "nr": "3",
+  "titel": "Punktion",
+  "start": 105.69
+ },
+ {
+  "nr": "4",
+  "titel": "Die Röhrchen: Reihenfolge",
+  "start": 128.2
+ },
+ {
+  "nr": "4",
+  "titel": "Die Röhrchen: Füllen und Mischen",
+  "start": 198.73
+ },
+ {
+  "nr": "5",
+  "titel": "Abschluss",
+  "start": 233.89
+ },
+ {
+  "nr": "6",
+  "titel": "Nachbereitung",
+  "start": 270.38
+ },
+ {
+  "nr": "",
+  "titel": "Häufige Fehler",
+  "start": 289.98
+ }
+]
